@@ -1,0 +1,33 @@
+# Development files
+.git
+.gitignore
+node_modules
+npm-debug.log
+*.tgz
+
+# Documentation
+README.zh-CN.md
+README.ja.md
+README.ko.md
+QUICKSTART.md
+CHANGELOG.md
+
+# Config files
+.DS_Store
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Test & CI
+.github
+.circleci
+.travis.yml
+test
+tests
+__tests__
+*.test.js
+*.spec.js
+.nyc_output
+coverage

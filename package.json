@@ -1,0 +1,51 @@
+{
+  "name": "docdude",
+  "version": "1.0.0",
+  "description": "Generate single-page documentation sites from Markdown files",
+  "main": "src/compile.js",
+  "type": "module",
+  "bin": {
+    "docdude": "bin/static-docs.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/timqian/docdude.git"
+  },
+  "homepage": "https://github.com/timqian/docdude#readme",
+  "bugs": {
+    "url": "https://github.com/timqian/docdude/issues"
+  },
+  "keywords": [
+    "static-site-generator",
+    "documentation",
+    "markdown",
+    "single-page",
+    "syntax-highlighting",
+    "responsive-design"
+  ],
+  "author": "timqian <timqian92@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "gray-matter": "^4.0.3",
+    "marked": "^9.0.0",
+    "cheerio": "^1.0.0-rc.12",
+    "handlebars": "^4.7.7",
+    "highlight.js": "^11.8.0",
+    "snake-case": "^3.0.4",
+    "fs-extra": "^11.1.1"
+  }
+}
