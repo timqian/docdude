@@ -1,8 +1,8 @@
-# docdude
+# DocDude
 
-English | [中文](./README.cn.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md)
+> English | [中文](./README.cn.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md)
 
-Docdude generates a static documentation website from a directory of markdown files. For example the [chart.xkcd](https://timqian.com/chart.xkcd) documentation is generated with:
+DocDude generates a static documentation website from a directory of markdown files. For example the [chart.xkcd](https://timqian.com/chart.xkcd) documentation is generated with:
 
 ```bash
 npx docdude --in docs --out docs-dist --title Chart.xkcd --subtitle 'xkcd styled chart lib'
